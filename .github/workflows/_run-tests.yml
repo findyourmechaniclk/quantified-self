@@ -1,6 +1,7 @@
 name: Reusable Testing Workflow
 
 on:
+  workflow_dispatch:
   workflow_call:
     inputs:
       ref:
